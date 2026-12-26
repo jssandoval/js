@@ -1,22 +1,22 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/_not-found/page-ac33b497debd589c.js"
-3:I[2593,["492","$2"],""]
-7:I[7121,[],""]
-8:I[4581,[],""]
-c:I[484,[],"OutletBoundary"]
+2:"static/chunks/app/_not-found/page-40ebb8997d3b2faa.js"
+3:I[42593,["9492","$2"],""]
+7:I[57121,[],""]
+8:I[74581,[],""]
+c:I[90484,[],"OutletBoundary"]
 d:"$Sreact.suspense"
 10:"ViewportBoundary"
-11:I[484,[],"$10"]
+11:I[90484,[],"$10"]
 12:"MetadataBoundary"
-13:I[484,[],"$12"]
-14:I[6869,[],"IconMark"]
-:HL["/_next/static/css/b0e54424cd1a557d.css","style"]
+13:I[90484,[],"$12"]
+14:I[86869,[],"IconMark"]
+:HL["/_next/static/css/1ca69ead5353e390.css","style"]
 5:X
 a:X
 a:C
 b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","html",null,{"lang":"es-GT","className":"__variable_231f96 __variable_855f89","children":["$","body",null,{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center gap-6 px-6 text-center","children":[["$","p",null,{"className":"eyebrow","children":"PÁGINA NO ENCONTRADA · PAGE NOT FOUND"}],["$","h1",null,{"className":"text-5xl","children":"Volvamos a construir."}],["$","p",null,{"className":"text-lg text-[var(--muted)]","children":"La dirección que abriste no está disponible."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-4","children":[["$","a",null,{"className":"button primary","href":"/","children":"Volver al portafolio"}],["$","a",null,{"className":"button outline","href":"/en/","lang":"en","children":"English version"}]]}]]}],["$","$L3",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-E0D1C5NL3K","strategy":"afterInteractive"}],["$","$L3",null,{"id":"google-analytics","strategy":"afterInteractive","children":"window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\"js\", new Date());\ngtag(\"config\", \"G-E0D1C5NL3K\");"}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$5"}}]]
 6:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$5"},"c":"$Qb"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b0e54424cd1a557d.css","precedence":"next"}]],["$","html",null,{"lang":"es-GT","className":"__variable_231f96 __variable_855f89","children":["$","body",null,{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center gap-6 px-6 text-center","children":[["$","p",null,{"className":"eyebrow","children":"PÁGINA NO ENCONTRADA · PAGE NOT FOUND"}],["$","h1",null,{"className":"text-5xl","children":"Volvamos a construir."}],["$","p",null,{"className":"text-lg text-[var(--muted)]","children":"La dirección que abriste no está disponible."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-4","children":[["$","a",null,{"className":"button primary","href":"/","children":"Volver al portafolio"}],["$","a",null,{"className":"button outline","href":"/en/","lang":"en","children":"English version"}]]}]]}],["$","$L3",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-E0D1C5NL3K","strategy":"afterInteractive"}],["$","$L3",null,{"id":"google-analytics","strategy":"afterInteractive","children":"window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\"js\", new Date());\ngtag(\"config\", \"G-E0D1C5NL3K\");"}]]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página no encontrada | Jaime Sandoval"}],["$","link","1",{"rel":"icon","href":"/assets/favicon.svg"}],["$","$L14","2",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$5"}},"a":"$@16","u":"$@17","b":"U3g4YpjosyYI5zVaAFDWT"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/1ca69ead5353e390.css","precedence":"next"}]],["$","html",null,{"lang":"es-GT","className":"__variable_231f96 __variable_855f89","children":["$","body",null,{"children":[["$","main",null,{"className":"mx-auto flex min-h-screen max-w-2xl flex-col items-center justify-center gap-6 px-6 text-center","children":[["$","p",null,{"className":"eyebrow","children":"PÁGINA NO ENCONTRADA · PAGE NOT FOUND"}],["$","h1",null,{"className":"text-5xl","children":"Volvamos a construir."}],["$","p",null,{"className":"text-lg text-[var(--muted)]","children":"La dirección que abriste no está disponible."}],["$","div",null,{"className":"flex flex-wrap justify-center gap-4","children":[["$","a",null,{"className":"button primary","href":"/","children":"Volver al portafolio"}],["$","a",null,{"className":"button outline","href":"/en/","lang":"en","children":"English version"}]]}]]}],["$","$L3",null,{"src":"https://www.googletagmanager.com/gtag/js?id=G-E0D1C5NL3K","strategy":"afterInteractive"}],["$","$L3",null,{"id":"google-analytics","strategy":"afterInteractive","children":"window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag(\"js\", new Date());\ngtag(\"config\", \"G-E0D1C5NL3K\");"}]]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Página no encontrada | Jaime Sandoval"}],["$","link","1",{"rel":"icon","href":"/assets/favicon.svg"}],["$","$L14","2",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$5"}},"a":"$@16","u":"$@17","b":"y1A95pMS-x7LfgHqGe60i"}
 e:null
 5:300
 17:true
